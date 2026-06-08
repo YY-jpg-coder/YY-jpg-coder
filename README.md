@@ -51,12 +51,6 @@ Research experience involving tooth surface contact modeling, loaded tooth conta
 **Engineering software:** SOLIDWORKS, CAD, Mastercam, Abaqus, COMSOL, Keil  
 **Workflow:** technical writing, project coordination, data analysis, presentation, documentation
 
-## GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YY-jpg-coder&show_icons=true&hide_border=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YY-jpg-coder&layout=compact&hide_border=true&theme=default)
-
 ## Contact
 
 - Website: [yy-jpg-coder.github.io](https://yy-jpg-coder.github.io/)
