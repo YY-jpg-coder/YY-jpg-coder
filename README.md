@@ -1,6 +1,6 @@
 # Yang Yan | YY-jpg-coder
 
-Undergraduate student at **Central South University**, majoring in the **Excellence Program for Intelligent Manufacturing**. My work focuses on mechanical design, intelligent manufacturing, engineering modeling, simulation, and practical innovation projects.
+Graduate student at **Zhejiang University**, majoring in the **Excellence Program for Intelligent Manufacturing**. My work focuses on mechanical design, intelligent manufacturing, engineering modeling, simulation, and practical innovation projects.
 
 [![Website](https://img.shields.io/badge/Website-yy--jpg--coder.github.io-1f7a68?style=flat-square)](https://yy-jpg-coder.github.io/)
 [![Email](https://img.shields.io/badge/Email-8211220321%40csu.edu.cn-195f54?style=flat-square)](mailto:8211220321@csu.edu.cn)
